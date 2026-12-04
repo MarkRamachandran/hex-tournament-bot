@@ -1,0 +1,202 @@
+{
+  "selected": {
+    "summary": {
+      "calls": 8000,
+      "avg_ms": 0.6584817196260246,
+      "max_ms": 7.640243999048835,
+      "invalid": 0,
+      "timeouts": 0,
+      "parity_mismatches": 0
+    },
+    "fixtures": [
+      {
+        "fixture": "unopposed",
+        "seat": 0,
+        "rounds": 1000,
+        "points": 4000,
+        "avg_ms": 0.8708836340028938,
+        "max_ms": 7.640243999048835,
+        "invalid": 0,
+        "timeouts": 0,
+        "parity_mismatches": 0
+      },
+      {
+        "fixture": "contested",
+        "seat": 1,
+        "rounds": 1000,
+        "points": 2955,
+        "avg_ms": 0.3888405740090093,
+        "max_ms": 1.228605999131105,
+        "invalid": 0,
+        "timeouts": 0,
+        "parity_mismatches": 0
+      },
+      {
+        "fixture": "two stubborn opponents",
+        "seat": 2,
+        "rounds": 1000,
+        "points": 2970,
+        "avg_ms": 0.42158309997830656,
+        "max_ms": 2.504443000361789,
+        "invalid": 0,
+        "timeouts": 0,
+        "parity_mismatches": 0
+      },
+      {
+        "fixture": "negotiation",
+        "seat": 0,
+        "rounds": 1000,
+        "points": 3296,
+        "avg_ms": 1.2644525229989085,
+        "max_ms": 7.405321999613079,
+        "invalid": 0,
+        "timeouts": 0,
+        "parity_mismatches": 0
+      },
+      {
+        "fixture": "long-period forecast",
+        "seat": 1,
+        "rounds": 1000,
+        "points": 3156,
+        "avg_ms": 0.8730707470149355,
+        "max_ms": 3.340604000186431,
+        "invalid": 0,
+        "timeouts": 0,
+        "parity_mismatches": 0
+      },
+      {
+        "fixture": "midgame shift",
+        "seat": 2,
+        "rounds": 1000,
+        "points": 3451,
+        "avg_ms": 0.44560728902251867,
+        "max_ms": 2.466583999193972,
+        "invalid": 0,
+        "timeouts": 0,
+        "parity_mismatches": 0
+      },
+      {
+        "fixture": "reactive opponents",
+        "seat": 0,
+        "rounds": 1000,
+        "points": 3586,
+        "avg_ms": 0.5229575320008735,
+        "max_ms": 5.4261889999907,
+        "invalid": 0,
+        "timeouts": 0,
+        "parity_mismatches": 0
+      },
+      {
+        "fixture": "random opponents",
+        "seat": 1,
+        "rounds": 1000,
+        "points": 2639,
+        "avg_ms": 0.4804583579807513,
+        "max_ms": 1.2815790014428785,
+        "invalid": 0,
+        "timeouts": 0,
+        "parity_mismatches": 0
+      }
+    ]
+  },
+  "full_v8_default": {
+    "summary": {
+      "calls": 8000,
+      "avg_ms": 0.7810216578830023,
+      "max_ms": 4.959009000231163,
+      "invalid": 0,
+      "timeouts": 0,
+      "parity_mismatches": 0
+    },
+    "fixtures": [
+      {
+        "fixture": "unopposed",
+        "seat": 0,
+        "rounds": 1000,
+        "points": 4000,
+        "avg_ms": 0.8006891039894981,
+        "max_ms": 2.0089049994567176,
+        "invalid": 0,
+        "timeouts": 0,
+        "parity_mismatches": 0
+      },
+      {
+        "fixture": "contested",
+        "seat": 1,
+        "rounds": 1000,
+        "points": 2640,
+        "avg_ms": 0.6234749070208636,
+        "max_ms": 4.923422000501887,
+        "invalid": 0,
+        "timeouts": 0,
+        "parity_mismatches": 0
+      },
+      {
+        "fixture": "two stubborn opponents",
+        "seat": 2,
+        "rounds": 1000,
+        "points": 2700,
+        "avg_ms": 0.6432882869758032,
+        "max_ms": 1.505636999354465,
+        "invalid": 0,
+        "timeouts": 0,
+        "parity_mismatches": 0
+      },
+      {
+        "fixture": "negotiation",
+        "seat": 0,
+        "rounds": 1000,
+        "points": 2996,
+        "avg_ms": 1.133764169009737,
+        "max_ms": 4.799468999408418,
+        "invalid": 0,
+        "timeouts": 0,
+        "parity_mismatches": 0
+      },
+      {
+        "fixture": "long-period forecast",
+        "seat": 1,
+        "rounds": 1000,
+        "points": 3156,
+        "avg_ms": 0.78589916803503,
+        "max_ms": 2.004130999921472,
+        "invalid": 0,
+        "timeouts": 0,
+        "parity_mismatches": 0
+      },
+      {
+        "fixture": "midgame shift",
+        "seat": 2,
+        "rounds": 1000,
+        "points": 2836,
+        "avg_ms": 0.7221396519980772,
+        "max_ms": 4.959009000231163,
+        "invalid": 0,
+        "timeouts": 0,
+        "parity_mismatches": 0
+      },
+      {
+        "fixture": "reactive opponents",
+        "seat": 0,
+        "rounds": 1000,
+        "points": 3820,
+        "avg_ms": 0.7652397559977544,
+        "max_ms": 2.590547999716364,
+        "invalid": 0,
+        "timeouts": 0,
+        "parity_mismatches": 0
+      },
+      {
+        "fixture": "random opponents",
+        "seat": 1,
+        "rounds": 1000,
+        "points": 2403,
+        "avg_ms": 0.7736782200372545,
+        "max_ms": 3.8090600010036724,
+        "invalid": 0,
+        "timeouts": 0,
+        "parity_mismatches": 0
+      }
+    ]
+  }
+}

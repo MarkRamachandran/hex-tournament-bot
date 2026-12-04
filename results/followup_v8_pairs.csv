@@ -1,0 +1,91 @@
+group,games,v6_average,comparison_average,difference,comparison_wins,v6_wins,ties
+confirmation adaptive / Aggressive copy / Always B,2,2955.0,3720.0,765.0,2,0,0
+confirmation adaptive / Aggressive copy / Commit through 8 collisions,2,2970.0,3720.0,750.0,2,0,0
+confirmation adaptive / Aggressive copy / Conditional EV,2,2955.0,3720.0,765.0,2,0,0
+confirmation adaptive / Aggressive copy / Cycle FL,2,3377.0,2868.0,-509.0,0,2,0
+confirmation adaptive / Aggressive copy / Delayed sharing recognizer,2,2970.0,2992.0,22.0,2,0,0
+confirmation adaptive / Aggressive copy / EV 24,2,2955.0,3720.0,765.0,2,0,0
+confirmation adaptive / Aggressive copy / EV 8,2,2955.0,3720.0,765.0,2,0,0
+confirmation adaptive / Aggressive copy / Lateral biased,2,2955.0,3352.0,397.0,2,0,0
+confirmation adaptive / Aggressive copy / Repeat on success,2,2955.0,3720.0,765.0,2,0,0
+confirmation adaptive / Always B / Commit through 8 collisions,2,2955.0,3952.0,997.0,2,0,0
+confirmation adaptive / Always B / Conditional EV,2,3996.0,3996.0,0.0,0,0,2
+confirmation adaptive / Always B / Cycle FL,2,3444.0,3240.0,-204.0,0,2,0
+confirmation adaptive / Always B / Delayed sharing recognizer,2,2955.0,2992.0,37.0,2,0,0
+confirmation adaptive / Always B / EV 24,2,3996.0,3996.0,0.0,0,0,2
+confirmation adaptive / Always B / EV 8,2,3996.0,3996.0,0.0,0,0,2
+confirmation adaptive / Always B / Lateral biased,2,3530.0,3530.0,0.0,0,0,2
+confirmation adaptive / Always B / Repeat on success,2,4000.0,4000.0,0.0,0,0,2
+confirmation adaptive / Commit through 8 collisions / Conditional EV,2,2955.0,3952.0,997.0,2,0,0
+confirmation adaptive / Commit through 8 collisions / Cycle FL,2,2970.0,3216.0,246.0,2,0,0
+confirmation adaptive / Commit through 8 collisions / Delayed sharing recognizer,2,2970.0,2992.0,22.0,2,0,0
+confirmation adaptive / Commit through 8 collisions / EV 24,2,2955.0,3952.0,997.0,2,0,0
+confirmation adaptive / Commit through 8 collisions / EV 8,2,2955.0,3952.0,997.0,2,0,0
+confirmation adaptive / Commit through 8 collisions / Lateral biased,2,2955.0,3562.0,607.0,2,0,0
+confirmation adaptive / Commit through 8 collisions / Repeat on success,2,2955.0,3952.0,997.0,2,0,0
+confirmation adaptive / Conditional EV / Cycle FL,2,2959.0,2968.0,9.0,2,0,0
+confirmation adaptive / Conditional EV / Delayed sharing recognizer,2,2955.0,2992.0,37.0,2,0,0
+confirmation adaptive / Conditional EV / EV 24,2,3996.0,3996.0,0.0,0,0,2
+confirmation adaptive / Conditional EV / EV 8,2,3996.0,3996.0,0.0,0,0,2
+confirmation adaptive / Conditional EV / Lateral biased,2,3580.0,3580.0,0.0,0,0,2
+confirmation adaptive / Conditional EV / Repeat on success,2,3996.0,3996.0,0.0,0,0,2
+confirmation adaptive / Cycle FL / Delayed sharing recognizer,2,2970.0,2700.0,-270.0,0,2,0
+confirmation adaptive / Cycle FL / EV 24,2,3459.0,3300.0,-159.0,0,2,0
+confirmation adaptive / Cycle FL / EV 8,2,3459.0,3300.0,-159.0,0,2,0
+confirmation adaptive / Cycle FL / Lateral biased,2,3229.5,3056.0,-173.5,0,2,0
+confirmation adaptive / Cycle FL / Repeat on success,2,3459.0,3300.0,-159.0,0,2,0
+confirmation adaptive / Delayed sharing recognizer / EV 24,2,2955.0,2992.0,37.0,2,0,0
+confirmation adaptive / Delayed sharing recognizer / EV 8,2,2955.0,2992.0,37.0,2,0,0
+confirmation adaptive / Delayed sharing recognizer / Lateral biased,2,2955.0,2730.5,-224.5,0,2,0
+confirmation adaptive / Delayed sharing recognizer / Repeat on success,2,2955.0,2992.0,37.0,2,0,0
+confirmation adaptive / EV 24 / EV 8,2,3996.0,3996.0,0.0,0,0,2
+confirmation adaptive / EV 24 / Lateral biased,2,3576.0,3576.0,0.0,0,0,2
+confirmation adaptive / EV 24 / Repeat on success,2,3996.0,3996.0,0.0,0,0,2
+confirmation adaptive / EV 8 / Lateral biased,2,3518.0,3518.0,0.0,0,0,2
+confirmation adaptive / EV 8 / Repeat on success,2,3996.0,3996.0,0.0,0,0,2
+confirmation adaptive / Lateral biased / Repeat on success,2,3590.0,3590.0,0.0,0,0,2
+confirmation mixed / Always F / Always L,2,2955.0,2640.0,-315.0,0,2,0
+confirmation mixed / Always F / Commit 50,2,2970.0,2640.0,-330.0,0,2,0
+confirmation mixed / Always F / Cycle RRF,2,2955.0,2640.0,-315.0,0,2,0
+confirmation mixed / Always F / EV 60,2,2955.0,2640.0,-315.0,0,2,0
+confirmation mixed / Always F / Half F then EV,2,2970.0,2700.0,-270.0,0,2,0
+confirmation mixed / Always F / Period-aware EV,2,2955.0,2640.0,-315.0,0,2,0
+confirmation mixed / Always F / Reacquisition opponent,2,2970.0,2637.0,-333.0,0,2,0
+confirmation mixed / Always F / Right-biased mix,2,2955.0,2637.0,-318.0,0,2,0
+confirmation mixed / Always F / Sharing recognizer,2,2970.0,2700.0,-270.0,0,2,0
+confirmation mixed / Always L / Commit 50,2,2955.0,3800.0,845.0,2,0,0
+confirmation mixed / Always L / Cycle RRF,2,2668.0,2668.0,0.0,0,0,2
+confirmation mixed / Always L / EV 60,2,3996.0,3996.0,0.0,0,0,2
+confirmation mixed / Always L / Half F then EV,2,2955.0,2640.0,-315.0,0,2,0
+confirmation mixed / Always L / Period-aware EV,2,3996.0,3996.0,0.0,0,0,2
+confirmation mixed / Always L / Reacquisition opponent,2,2963.0,2961.0,-2.0,0,2,0
+confirmation mixed / Always L / Right-biased mix,2,3586.0,3586.0,0.0,0,0,2
+confirmation mixed / Always L / Sharing recognizer,2,3296.0,2996.0,-300.0,0,2,0
+confirmation mixed / Commit 50 / Cycle RRF,2,2955.0,2532.0,-423.0,0,2,0
+confirmation mixed / Commit 50 / EV 60,2,2955.0,3800.0,845.0,2,0,0
+confirmation mixed / Commit 50 / Half F then EV,2,2970.0,2640.0,-330.0,0,2,0
+confirmation mixed / Commit 50 / Period-aware EV,2,2955.0,3800.0,845.0,2,0,0
+confirmation mixed / Commit 50 / Reacquisition opponent,2,3643.0,2841.0,-802.0,0,2,0
+confirmation mixed / Commit 50 / Right-biased mix,2,2955.0,3432.0,477.0,2,0,0
+confirmation mixed / Commit 50 / Sharing recognizer,2,2970.0,2996.0,26.0,2,0,0
+confirmation mixed / Cycle RRF / EV 60,2,2664.0,2664.0,0.0,0,0,2
+confirmation mixed / Cycle RRF / Half F then EV,2,3270.0,2836.0,-434.0,0,2,0
+confirmation mixed / Cycle RRF / Period-aware EV,2,2664.0,2664.0,0.0,0,0,2
+confirmation mixed / Cycle RRF / Reacquisition opponent,2,3489.0,3306.0,-183.0,0,2,0
+confirmation mixed / Cycle RRF / Right-biased mix,2,3127.5,2975.5,-152.0,0,2,0
+confirmation mixed / Cycle RRF / Sharing recognizer,2,3296.0,2996.0,-300.0,0,2,0
+confirmation mixed / EV 60 / Half F then EV,2,2955.0,2640.0,-315.0,0,2,0
+confirmation mixed / EV 60 / Period-aware EV,2,3996.0,3996.0,0.0,0,0,2
+confirmation mixed / EV 60 / Reacquisition opponent,2,2963.0,2961.0,-2.0,0,2,0
+confirmation mixed / EV 60 / Right-biased mix,2,3542.0,3542.0,0.0,0,0,2
+confirmation mixed / EV 60 / Sharing recognizer,2,3296.0,2996.0,-300.0,0,2,0
+confirmation mixed / Half F then EV / Period-aware EV,2,2955.0,2640.0,-315.0,0,2,0
+confirmation mixed / Half F then EV / Reacquisition opponent,2,3258.0,2685.0,-573.0,0,2,0
+confirmation mixed / Half F then EV / Right-biased mix,2,2955.0,2640.0,-315.0,0,2,0
+confirmation mixed / Half F then EV / Sharing recognizer,2,2970.0,2700.0,-270.0,0,2,0
+confirmation mixed / Period-aware EV / Reacquisition opponent,2,2963.0,3018.0,55.0,2,0,0
+confirmation mixed / Period-aware EV / Right-biased mix,2,3590.0,3590.0,0.0,0,0,2
+confirmation mixed / Period-aware EV / Sharing recognizer,2,3296.0,2996.0,-300.0,0,2,0
+confirmation mixed / Reacquisition opponent / Right-biased mix,2,2963.0,2922.5,-40.5,0,2,0
+confirmation mixed / Reacquisition opponent / Sharing recognizer,2,2970.0,2725.0,-245.0,0,2,0
+confirmation mixed / Right-biased mix / Sharing recognizer,2,2977.0,2711.5,-265.5,0,2,0

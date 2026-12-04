@@ -1,0 +1,451 @@
+population,seed,left,right,with_sharing,without_sharing,difference
+adaptive field,6901,Always F,Always R,2955,2970,15
+adaptive field,9743,Always F,Always R,2955,2970,15
+adaptive field,6901,Always F,Commit 25,2970,2970,0
+adaptive field,9743,Always F,Commit 25,2970,2970,0
+adaptive field,6901,Always F,Cycle FR,2970,2970,0
+adaptive field,9743,Always F,Cycle FR,2970,2970,0
+adaptive field,6901,Always F,Delayed sharing recognizer,2970,2970,0
+adaptive field,9743,Always F,Delayed sharing recognizer,2970,2970,0
+adaptive field,6901,Always F,EV 60,2955,2970,15
+adaptive field,9743,Always F,EV 60,2955,2970,15
+adaptive field,6901,Always F,EV full,2955,2970,15
+adaptive field,9743,Always F,EV full,2955,2970,15
+adaptive field,6901,Always F,Left-biased mix,2955,2970,15
+adaptive field,9743,Always F,Left-biased mix,2955,2970,15
+adaptive field,6901,Always F,Period-aware EV,2955,2970,15
+adaptive field,9743,Always F,Period-aware EV,2955,2970,15
+adaptive field,6901,Always F,Repeat on success,2955,2970,15
+adaptive field,9743,Always F,Repeat on success,2955,2970,15
+adaptive field,6901,Always R,Commit 25,2955,2970,15
+adaptive field,9743,Always R,Commit 25,2955,2970,15
+adaptive field,6901,Always R,Cycle FR,3459,3466,7
+adaptive field,9743,Always R,Cycle FR,3459,3466,7
+adaptive field,6901,Always R,Delayed sharing recognizer,2955,2970,15
+adaptive field,9743,Always R,Delayed sharing recognizer,2955,2970,15
+adaptive field,6901,Always R,EV 60,3996,3996,0
+adaptive field,9743,Always R,EV 60,3996,3996,0
+adaptive field,6901,Always R,EV full,3996,3996,0
+adaptive field,9743,Always R,EV full,3996,3996,0
+adaptive field,6901,Always R,Left-biased mix,3117,3140,23
+adaptive field,9743,Always R,Left-biased mix,3244,3244,0
+adaptive field,6901,Always R,Period-aware EV,3996,3996,0
+adaptive field,9743,Always R,Period-aware EV,3996,3996,0
+adaptive field,6901,Always R,Repeat on success,4000,4000,0
+adaptive field,9743,Always R,Repeat on success,4000,4000,0
+adaptive field,6901,Commit 25,Cycle FR,2970,2970,0
+adaptive field,9743,Commit 25,Cycle FR,2970,2970,0
+adaptive field,6901,Commit 25,Delayed sharing recognizer,2970,2970,0
+adaptive field,9743,Commit 25,Delayed sharing recognizer,2970,2970,0
+adaptive field,6901,Commit 25,EV 60,2955,2970,15
+adaptive field,9743,Commit 25,EV 60,2955,2970,15
+adaptive field,6901,Commit 25,EV full,2955,2970,15
+adaptive field,9743,Commit 25,EV full,2955,2970,15
+adaptive field,6901,Commit 25,Left-biased mix,3134,3149,15
+adaptive field,9743,Commit 25,Left-biased mix,3010,3025,15
+adaptive field,6901,Commit 25,Period-aware EV,2955,2970,15
+adaptive field,9743,Commit 25,Period-aware EV,2955,2970,15
+adaptive field,6901,Commit 25,Repeat on success,2955,2970,15
+adaptive field,9743,Commit 25,Repeat on success,2955,2970,15
+adaptive field,6901,Cycle FR,Delayed sharing recognizer,2970,2970,0
+adaptive field,9743,Cycle FR,Delayed sharing recognizer,2970,2970,0
+adaptive field,6901,Cycle FR,EV 60,3401,3390,-11
+adaptive field,9743,Cycle FR,EV 60,3401,3390,-11
+adaptive field,6901,Cycle FR,EV full,3401,3390,-11
+adaptive field,9743,Cycle FR,EV full,3401,3390,-11
+adaptive field,6901,Cycle FR,Left-biased mix,2851,2862,11
+adaptive field,9743,Cycle FR,Left-biased mix,2781,2788,7
+adaptive field,6901,Cycle FR,Period-aware EV,2907,2386,-521
+adaptive field,9743,Cycle FR,Period-aware EV,2907,2386,-521
+adaptive field,6901,Cycle FR,Repeat on success,3444,3466,22
+adaptive field,9743,Cycle FR,Repeat on success,3444,3466,22
+adaptive field,6901,Delayed sharing recognizer,EV 60,2955,2970,15
+adaptive field,9743,Delayed sharing recognizer,EV 60,2955,2970,15
+adaptive field,6901,Delayed sharing recognizer,EV full,2955,2970,15
+adaptive field,9743,Delayed sharing recognizer,EV full,2955,2970,15
+adaptive field,6901,Delayed sharing recognizer,Left-biased mix,2955,2970,15
+adaptive field,9743,Delayed sharing recognizer,Left-biased mix,2955,2970,15
+adaptive field,6901,Delayed sharing recognizer,Period-aware EV,2955,2970,15
+adaptive field,9743,Delayed sharing recognizer,Period-aware EV,2955,2970,15
+adaptive field,6901,Delayed sharing recognizer,Repeat on success,2955,2970,15
+adaptive field,9743,Delayed sharing recognizer,Repeat on success,2955,2970,15
+adaptive field,6901,EV 60,EV full,3996,3996,0
+adaptive field,9743,EV 60,EV full,3996,3996,0
+adaptive field,6901,EV 60,Left-biased mix,3224,3224,0
+adaptive field,9743,EV 60,Left-biased mix,3168,3168,0
+adaptive field,6901,EV 60,Period-aware EV,3996,3996,0
+adaptive field,9743,EV 60,Period-aware EV,3996,3996,0
+adaptive field,6901,EV 60,Repeat on success,3996,3996,0
+adaptive field,9743,EV 60,Repeat on success,3996,3996,0
+adaptive field,6901,EV full,Left-biased mix,3152,3152,0
+adaptive field,9743,EV full,Left-biased mix,3204,3204,0
+adaptive field,6901,EV full,Period-aware EV,3996,3996,0
+adaptive field,9743,EV full,Period-aware EV,3996,3996,0
+adaptive field,6901,EV full,Repeat on success,3996,3996,0
+adaptive field,9743,EV full,Repeat on success,3996,3996,0
+adaptive field,6901,Left-biased mix,Period-aware EV,3200,3200,0
+adaptive field,9743,Left-biased mix,Period-aware EV,3148,3148,0
+adaptive field,6901,Left-biased mix,Repeat on success,3200,3226,26
+adaptive field,9743,Left-biased mix,Repeat on success,3128,3128,0
+adaptive field,6901,Period-aware EV,Repeat on success,3996,3996,0
+adaptive field,9743,Period-aware EV,Repeat on success,3996,3996,0
+aggressive field,6901,Always F,Always F / A,2970,2970,0
+aggressive field,9743,Always F,Always F / A,2970,2970,0
+aggressive field,6901,Always F,Always F / B,2970,2970,0
+aggressive field,9743,Always F,Always F / B,2970,2970,0
+aggressive field,6901,Always F,Commit 250,2970,2970,0
+aggressive field,9743,Always F,Commit 250,2970,2970,0
+aggressive field,6901,Always F,Commit through 22 collisions,2970,2970,0
+aggressive field,9743,Always F,Commit through 22 collisions,2970,2970,0
+aggressive field,6901,Always F,Contests forward,2970,2970,0
+aggressive field,9743,Always F,Contests forward,2970,2970,0
+aggressive field,6901,Always F,Half L then F,2955,2970,15
+aggressive field,9743,Always F,Half L then F,2955,2970,15
+aggressive field,6901,Always F,Predictive copy,2970,2970,0
+aggressive field,9743,Always F,Predictive copy,2970,2970,0
+aggressive field,6901,Always F,Reacquisition opponent,2970,2970,0
+aggressive field,9743,Always F,Reacquisition opponent,2970,2970,0
+aggressive field,6901,Always F,Right-biased mix,2955,2970,15
+aggressive field,9743,Always F,Right-biased mix,2955,2970,15
+aggressive field,6901,Always F / A,Always F / B,2970,2970,0
+aggressive field,9743,Always F / A,Always F / B,2970,2970,0
+aggressive field,6901,Always F / A,Commit 250,2970,2970,0
+aggressive field,9743,Always F / A,Commit 250,2970,2970,0
+aggressive field,6901,Always F / A,Commit through 22 collisions,2970,2970,0
+aggressive field,9743,Always F / A,Commit through 22 collisions,2970,2970,0
+aggressive field,6901,Always F / A,Contests forward,2970,2970,0
+aggressive field,9743,Always F / A,Contests forward,2970,2970,0
+aggressive field,6901,Always F / A,Half L then F,2955,2970,15
+aggressive field,9743,Always F / A,Half L then F,2955,2970,15
+aggressive field,6901,Always F / A,Predictive copy,2970,2970,0
+aggressive field,9743,Always F / A,Predictive copy,2970,2970,0
+aggressive field,6901,Always F / A,Reacquisition opponent,2970,2970,0
+aggressive field,9743,Always F / A,Reacquisition opponent,2970,2970,0
+aggressive field,6901,Always F / A,Right-biased mix,2955,2970,15
+aggressive field,9743,Always F / A,Right-biased mix,2955,2970,15
+aggressive field,6901,Always F / B,Commit 250,2970,2970,0
+aggressive field,9743,Always F / B,Commit 250,2970,2970,0
+aggressive field,6901,Always F / B,Commit through 22 collisions,2970,2970,0
+aggressive field,9743,Always F / B,Commit through 22 collisions,2970,2970,0
+aggressive field,6901,Always F / B,Contests forward,2970,2970,0
+aggressive field,9743,Always F / B,Contests forward,2970,2970,0
+aggressive field,6901,Always F / B,Half L then F,2955,2970,15
+aggressive field,9743,Always F / B,Half L then F,2955,2970,15
+aggressive field,6901,Always F / B,Predictive copy,2970,2970,0
+aggressive field,9743,Always F / B,Predictive copy,2970,2970,0
+aggressive field,6901,Always F / B,Reacquisition opponent,2970,2970,0
+aggressive field,9743,Always F / B,Reacquisition opponent,2970,2970,0
+aggressive field,6901,Always F / B,Right-biased mix,2955,2970,15
+aggressive field,9743,Always F / B,Right-biased mix,2955,2970,15
+aggressive field,6901,Commit 250,Commit through 22 collisions,2970,2970,0
+aggressive field,9743,Commit 250,Commit through 22 collisions,2970,2970,0
+aggressive field,6901,Commit 250,Contests forward,3390,3390,0
+aggressive field,9743,Commit 250,Contests forward,3390,3390,0
+aggressive field,6901,Commit 250,Half L then F,2955,2970,15
+aggressive field,9743,Commit 250,Half L then F,2955,2970,15
+aggressive field,6901,Commit 250,Predictive copy,2970,2970,0
+aggressive field,9743,Commit 250,Predictive copy,2970,2970,0
+aggressive field,6901,Commit 250,Reacquisition opponent,3555,3555,0
+aggressive field,9743,Commit 250,Reacquisition opponent,3555,3555,0
+aggressive field,6901,Commit 250,Right-biased mix,2955,2970,15
+aggressive field,9743,Commit 250,Right-biased mix,2955,2970,15
+aggressive field,6901,Commit through 22 collisions,Contests forward,2970,2970,0
+aggressive field,9743,Commit through 22 collisions,Contests forward,2970,2970,0
+aggressive field,6901,Commit through 22 collisions,Half L then F,2955,2970,15
+aggressive field,9743,Commit through 22 collisions,Half L then F,2955,2970,15
+aggressive field,6901,Commit through 22 collisions,Predictive copy,2969,2969,0
+aggressive field,9743,Commit through 22 collisions,Predictive copy,2969,2969,0
+aggressive field,6901,Commit through 22 collisions,Reacquisition opponent,2970,2970,0
+aggressive field,9743,Commit through 22 collisions,Reacquisition opponent,2970,2970,0
+aggressive field,6901,Commit through 22 collisions,Right-biased mix,2955,2970,15
+aggressive field,9743,Commit through 22 collisions,Right-biased mix,2955,2970,15
+aggressive field,6901,Contests forward,Half L then F,2955,2970,15
+aggressive field,9743,Contests forward,Half L then F,2955,2970,15
+aggressive field,6901,Contests forward,Predictive copy,2970,2970,0
+aggressive field,9743,Contests forward,Predictive copy,2970,2970,0
+aggressive field,6901,Contests forward,Reacquisition opponent,3380,3380,0
+aggressive field,9743,Contests forward,Reacquisition opponent,3380,3380,0
+aggressive field,6901,Contests forward,Right-biased mix,2955,2970,15
+aggressive field,9743,Contests forward,Right-biased mix,2955,2970,15
+aggressive field,6901,Half L then F,Predictive copy,3247,2970,-277
+aggressive field,9743,Half L then F,Predictive copy,3247,2970,-277
+aggressive field,6901,Half L then F,Reacquisition opponent,2963,2970,7
+aggressive field,9743,Half L then F,Reacquisition opponent,2963,2970,7
+aggressive field,6901,Half L then F,Right-biased mix,3282,3282,0
+aggressive field,9743,Half L then F,Right-biased mix,3288,3288,0
+aggressive field,6901,Predictive copy,Reacquisition opponent,3000,3000,0
+aggressive field,9743,Predictive copy,Reacquisition opponent,3000,3000,0
+aggressive field,6901,Predictive copy,Right-biased mix,3186,2970,-216
+aggressive field,9743,Predictive copy,Right-biased mix,3183,2970,-213
+aggressive field,6901,Reacquisition opponent,Right-biased mix,2959,2970,11
+aggressive field,9743,Reacquisition opponent,Right-biased mix,2959,2970,11
+predictable field,6901,Always B,Conditional EV,3996,3996,0
+predictable field,9743,Always B,Conditional EV,3996,3996,0
+predictable field,6901,Always B,Cycle FRRBLFLBRLFRBLLRFRB,3156,3156,0
+predictable field,9743,Always B,Cycle FRRBLFLBRLFRBLLRFRB,3156,3156,0
+predictable field,6901,Always B,Cycle LRLFFBRLF,2668,2668,0
+predictable field,9743,Always B,Cycle LRLFFBRLF,2668,2668,0
+predictable field,6901,Always B,Cycle RRF,2668,2668,0
+predictable field,9743,Always B,Cycle RRF,2668,2668,0
+predictable field,6901,Always B,Decay forward aggression,3708,3708,0
+predictable field,9743,Always B,Decay forward aggression,3676,3676,0
+predictable field,6901,Always B,EV decay,3996,3996,0
+predictable field,9743,Always B,EV decay,3996,3996,0
+predictable field,6901,Always B,Forward/back mix,2980,2979,-1
+predictable field,9743,Always B,Forward/back mix,2939,2950,11
+predictable field,6901,Always B,Half F then EV,2955,2970,15
+predictable field,9743,Always B,Half F then EV,2955,2970,15
+predictable field,6901,Always B,Toward forward opponent,3996,3996,0
+predictable field,9743,Always B,Toward forward opponent,3996,3996,0
+predictable field,6901,Conditional EV,Cycle FRRBLFLBRLFRBLLRFRB,3156,3156,0
+predictable field,9743,Conditional EV,Cycle FRRBLFLBRLFRBLLRFRB,3156,3156,0
+predictable field,6901,Conditional EV,Cycle LRLFFBRLF,2664,2664,0
+predictable field,9743,Conditional EV,Cycle LRLFFBRLF,2664,2664,0
+predictable field,6901,Conditional EV,Cycle RRF,2664,2664,0
+predictable field,9743,Conditional EV,Cycle RRF,2664,2664,0
+predictable field,6901,Conditional EV,Decay forward aggression,3640,3640,0
+predictable field,9743,Conditional EV,Decay forward aggression,3652,3652,0
+predictable field,6901,Conditional EV,EV decay,3996,3996,0
+predictable field,9743,Conditional EV,EV decay,3996,3996,0
+predictable field,6901,Conditional EV,Forward/back mix,2887,2897,10
+predictable field,9743,Conditional EV,Forward/back mix,2949,2943,-6
+predictable field,6901,Conditional EV,Half F then EV,2955,2970,15
+predictable field,9743,Conditional EV,Half F then EV,2955,2970,15
+predictable field,6901,Conditional EV,Toward forward opponent,3996,3996,0
+predictable field,9743,Conditional EV,Toward forward opponent,3996,3996,0
+predictable field,6901,Cycle FRRBLFLBRLFRBLLRFRB,Cycle LRLFFBRLF,3015,3015,0
+predictable field,9743,Cycle FRRBLFLBRLFRBLLRFRB,Cycle LRLFFBRLF,3015,3015,0
+predictable field,6901,Cycle FRRBLFLBRLFRBLLRFRB,Cycle RRF,2991,2991,0
+predictable field,9743,Cycle FRRBLFLBRLFRBLLRFRB,Cycle RRF,2991,2991,0
+predictable field,6901,Cycle FRRBLFLBRLFRBLLRFRB,Decay forward aggression,2868,2868,0
+predictable field,9743,Cycle FRRBLFLBRLFRBLLRFRB,Decay forward aggression,2900,2900,0
+predictable field,6901,Cycle FRRBLFLBRLFRBLLRFRB,EV decay,3156,3156,0
+predictable field,9743,Cycle FRRBLFLBRLFRBLLRFRB,EV decay,3156,3156,0
+predictable field,6901,Cycle FRRBLFLBRLFRBLLRFRB,Forward/back mix,2906,2906,0
+predictable field,9743,Cycle FRRBLFLBRLFRBLLRFRB,Forward/back mix,2875,2882,7
+predictable field,6901,Cycle FRRBLFLBRLFRBLLRFRB,Half F then EV,2955,2970,15
+predictable field,9743,Cycle FRRBLFLBRLFRBLLRFRB,Half F then EV,2955,2970,15
+predictable field,6901,Cycle FRRBLFLBRLFRBLLRFRB,Toward forward opponent,3156,3156,0
+predictable field,9743,Cycle FRRBLFLBRLFRBLLRFRB,Toward forward opponent,3156,3156,0
+predictable field,6901,Cycle LRLFFBRLF,Cycle RRF,3413,3413,0
+predictable field,9743,Cycle LRLFFBRLF,Cycle RRF,3413,3413,0
+predictable field,6901,Cycle LRLFFBRLF,Decay forward aggression,2995,2985,-10
+predictable field,9743,Cycle LRLFFBRLF,Decay forward aggression,2954,2958,4
+predictable field,6901,Cycle LRLFFBRLF,EV decay,2664,2664,0
+predictable field,9743,Cycle LRLFFBRLF,EV decay,2664,2664,0
+predictable field,6901,Cycle LRLFFBRLF,Forward/back mix,2925,2935,10
+predictable field,9743,Cycle LRLFFBRLF,Forward/back mix,2895,2898,3
+predictable field,6901,Cycle LRLFFBRLF,Half F then EV,2955,2970,15
+predictable field,9743,Cycle LRLFFBRLF,Half F then EV,2955,2970,15
+predictable field,6901,Cycle LRLFFBRLF,Toward forward opponent,2664,2664,0
+predictable field,9743,Cycle LRLFFBRLF,Toward forward opponent,2664,2664,0
+predictable field,6901,Cycle RRF,Decay forward aggression,2468,2468,0
+predictable field,9743,Cycle RRF,Decay forward aggression,2424,2424,0
+predictable field,6901,Cycle RRF,EV decay,2664,2664,0
+predictable field,9743,Cycle RRF,EV decay,2664,2664,0
+predictable field,6901,Cycle RRF,Forward/back mix,2815,2816,1
+predictable field,9743,Cycle RRF,Forward/back mix,2803,2806,3
+predictable field,6901,Cycle RRF,Half F then EV,3270,3285,15
+predictable field,9743,Cycle RRF,Half F then EV,3270,3285,15
+predictable field,6901,Cycle RRF,Toward forward opponent,2664,2664,0
+predictable field,9743,Cycle RRF,Toward forward opponent,2664,2664,0
+predictable field,6901,Decay forward aggression,EV decay,3660,3660,0
+predictable field,9743,Decay forward aggression,EV decay,3644,3644,0
+predictable field,6901,Decay forward aggression,Forward/back mix,2702,2703,1
+predictable field,9743,Decay forward aggression,Forward/back mix,2710,2717,7
+predictable field,6901,Decay forward aggression,Half F then EV,2955,2970,15
+predictable field,9743,Decay forward aggression,Half F then EV,2955,2970,15
+predictable field,6901,Decay forward aggression,Toward forward opponent,3728,3728,0
+predictable field,9743,Decay forward aggression,Toward forward opponent,3692,3692,0
+predictable field,6901,EV decay,Forward/back mix,2969,2979,10
+predictable field,9743,EV decay,Forward/back mix,2712,2716,4
+predictable field,6901,EV decay,Half F then EV,2955,2970,15
+predictable field,9743,EV decay,Half F then EV,2955,2970,15
+predictable field,6901,EV decay,Toward forward opponent,3996,3996,0
+predictable field,9743,EV decay,Toward forward opponent,3996,3996,0
+predictable field,6901,Forward/back mix,Half F then EV,2949,2949,0
+predictable field,9743,Forward/back mix,Half F then EV,2955,2970,15
+predictable field,6901,Forward/back mix,Toward forward opponent,2970,2977,7
+predictable field,9743,Forward/back mix,Toward forward opponent,2975,2975,0
+predictable field,6901,Half F then EV,Toward forward opponent,2955,2970,15
+predictable field,9743,Half F then EV,Toward forward opponent,2955,2970,15
+confirmation mixed,25121,Always F,Always L,2955,2970,15
+confirmation mixed,67191,Always F,Always L,2955,2970,15
+confirmation mixed,25121,Always F,Commit 50,2970,2970,0
+confirmation mixed,67191,Always F,Commit 50,2970,2970,0
+confirmation mixed,25121,Always F,Cycle RRF,2955,2970,15
+confirmation mixed,67191,Always F,Cycle RRF,2955,2970,15
+confirmation mixed,25121,Always F,EV 60,2955,2970,15
+confirmation mixed,67191,Always F,EV 60,2955,2970,15
+confirmation mixed,25121,Always F,Half F then EV,2970,2970,0
+confirmation mixed,67191,Always F,Half F then EV,2970,2970,0
+confirmation mixed,25121,Always F,Period-aware EV,2955,2970,15
+confirmation mixed,67191,Always F,Period-aware EV,2955,2970,15
+confirmation mixed,25121,Always F,Reacquisition opponent,2970,2970,0
+confirmation mixed,67191,Always F,Reacquisition opponent,2970,2970,0
+confirmation mixed,25121,Always F,Right-biased mix,2955,2970,15
+confirmation mixed,67191,Always F,Right-biased mix,2955,2970,15
+confirmation mixed,25121,Always F,Sharing recognizer,2970,2970,0
+confirmation mixed,67191,Always F,Sharing recognizer,2970,2970,0
+confirmation mixed,25121,Always L,Commit 50,2955,2970,15
+confirmation mixed,67191,Always L,Commit 50,2955,2970,15
+confirmation mixed,25121,Always L,Cycle RRF,2668,2668,0
+confirmation mixed,67191,Always L,Cycle RRF,2668,2668,0
+confirmation mixed,25121,Always L,EV 60,3996,3996,0
+confirmation mixed,67191,Always L,EV 60,3996,3996,0
+confirmation mixed,25121,Always L,Half F then EV,2955,2970,15
+confirmation mixed,67191,Always L,Half F then EV,2955,2970,15
+confirmation mixed,25121,Always L,Period-aware EV,3996,3996,0
+confirmation mixed,67191,Always L,Period-aware EV,3996,3996,0
+confirmation mixed,25121,Always L,Reacquisition opponent,2963,2970,7
+confirmation mixed,67191,Always L,Reacquisition opponent,2963,2970,7
+confirmation mixed,25121,Always L,Right-biased mix,3600,3600,0
+confirmation mixed,67191,Always L,Right-biased mix,3572,3572,0
+confirmation mixed,25121,Always L,Sharing recognizer,3296,2970,-326
+confirmation mixed,67191,Always L,Sharing recognizer,3296,2970,-326
+confirmation mixed,25121,Commit 50,Cycle RRF,2955,2970,15
+confirmation mixed,67191,Commit 50,Cycle RRF,2955,2970,15
+confirmation mixed,25121,Commit 50,EV 60,2955,2970,15
+confirmation mixed,67191,Commit 50,EV 60,2955,2970,15
+confirmation mixed,25121,Commit 50,Half F then EV,2970,2970,0
+confirmation mixed,67191,Commit 50,Half F then EV,2970,2970,0
+confirmation mixed,25121,Commit 50,Period-aware EV,2955,2970,15
+confirmation mixed,67191,Commit 50,Period-aware EV,2955,2970,15
+confirmation mixed,25121,Commit 50,Reacquisition opponent,3643,3643,0
+confirmation mixed,67191,Commit 50,Reacquisition opponent,3643,3643,0
+confirmation mixed,25121,Commit 50,Right-biased mix,2955,2970,15
+confirmation mixed,67191,Commit 50,Right-biased mix,2955,2970,15
+confirmation mixed,25121,Commit 50,Sharing recognizer,2970,2970,0
+confirmation mixed,67191,Commit 50,Sharing recognizer,2970,2970,0
+confirmation mixed,25121,Cycle RRF,EV 60,2664,2664,0
+confirmation mixed,67191,Cycle RRF,EV 60,2664,2664,0
+confirmation mixed,25121,Cycle RRF,Half F then EV,3270,3285,15
+confirmation mixed,67191,Cycle RRF,Half F then EV,3270,3285,15
+confirmation mixed,25121,Cycle RRF,Period-aware EV,2664,2664,0
+confirmation mixed,67191,Cycle RRF,Period-aware EV,2664,2664,0
+confirmation mixed,25121,Cycle RRF,Reacquisition opponent,3489,3496,7
+confirmation mixed,67191,Cycle RRF,Reacquisition opponent,3489,3496,7
+confirmation mixed,25121,Cycle RRF,Right-biased mix,3192,3196,4
+confirmation mixed,67191,Cycle RRF,Right-biased mix,3063,3076,13
+confirmation mixed,25121,Cycle RRF,Sharing recognizer,3296,2970,-326
+confirmation mixed,67191,Cycle RRF,Sharing recognizer,3296,2970,-326
+confirmation mixed,25121,EV 60,Half F then EV,2955,2970,15
+confirmation mixed,67191,EV 60,Half F then EV,2955,2970,15
+confirmation mixed,25121,EV 60,Period-aware EV,3996,3996,0
+confirmation mixed,67191,EV 60,Period-aware EV,3996,3996,0
+confirmation mixed,25121,EV 60,Reacquisition opponent,2963,2970,7
+confirmation mixed,67191,EV 60,Reacquisition opponent,2963,2970,7
+confirmation mixed,25121,EV 60,Right-biased mix,3556,3556,0
+confirmation mixed,67191,EV 60,Right-biased mix,3528,3528,0
+confirmation mixed,25121,EV 60,Sharing recognizer,3296,2970,-326
+confirmation mixed,67191,EV 60,Sharing recognizer,3296,2970,-326
+confirmation mixed,25121,Half F then EV,Period-aware EV,2955,2970,15
+confirmation mixed,67191,Half F then EV,Period-aware EV,2955,2970,15
+confirmation mixed,25121,Half F then EV,Reacquisition opponent,3258,3258,0
+confirmation mixed,67191,Half F then EV,Reacquisition opponent,3258,3258,0
+confirmation mixed,25121,Half F then EV,Right-biased mix,2955,2970,15
+confirmation mixed,67191,Half F then EV,Right-biased mix,2955,2970,15
+confirmation mixed,25121,Half F then EV,Sharing recognizer,2970,2970,0
+confirmation mixed,67191,Half F then EV,Sharing recognizer,2970,2970,0
+confirmation mixed,25121,Period-aware EV,Reacquisition opponent,2963,2970,7
+confirmation mixed,67191,Period-aware EV,Reacquisition opponent,2963,2970,7
+confirmation mixed,25121,Period-aware EV,Right-biased mix,3564,3564,0
+confirmation mixed,67191,Period-aware EV,Right-biased mix,3616,3616,0
+confirmation mixed,25121,Period-aware EV,Sharing recognizer,3296,2970,-326
+confirmation mixed,67191,Period-aware EV,Sharing recognizer,3296,2970,-326
+confirmation mixed,25121,Reacquisition opponent,Right-biased mix,2963,2970,7
+confirmation mixed,67191,Reacquisition opponent,Right-biased mix,2963,2970,7
+confirmation mixed,25121,Reacquisition opponent,Sharing recognizer,2970,2970,0
+confirmation mixed,67191,Reacquisition opponent,Sharing recognizer,2970,2970,0
+confirmation mixed,25121,Right-biased mix,Sharing recognizer,2986,2970,-16
+confirmation mixed,67191,Right-biased mix,Sharing recognizer,2968,2970,2
+confirmation adaptive,25121,Aggressive copy,Always B,2955,2970,15
+confirmation adaptive,67191,Aggressive copy,Always B,2955,2970,15
+confirmation adaptive,25121,Aggressive copy,Commit through 8 collisions,2970,2970,0
+confirmation adaptive,67191,Aggressive copy,Commit through 8 collisions,2970,2970,0
+confirmation adaptive,25121,Aggressive copy,Conditional EV,2955,2970,15
+confirmation adaptive,67191,Aggressive copy,Conditional EV,2955,2970,15
+confirmation adaptive,25121,Aggressive copy,Cycle FL,3377,3377,0
+confirmation adaptive,67191,Aggressive copy,Cycle FL,3377,3377,0
+confirmation adaptive,25121,Aggressive copy,Delayed sharing recognizer,2970,2970,0
+confirmation adaptive,67191,Aggressive copy,Delayed sharing recognizer,2970,2970,0
+confirmation adaptive,25121,Aggressive copy,EV 24,2955,2970,15
+confirmation adaptive,67191,Aggressive copy,EV 24,2955,2970,15
+confirmation adaptive,25121,Aggressive copy,EV 8,2955,2970,15
+confirmation adaptive,67191,Aggressive copy,EV 8,2955,2970,15
+confirmation adaptive,25121,Aggressive copy,Lateral biased,2955,2970,15
+confirmation adaptive,67191,Aggressive copy,Lateral biased,2955,2970,15
+confirmation adaptive,25121,Aggressive copy,Repeat on success,2955,2970,15
+confirmation adaptive,67191,Aggressive copy,Repeat on success,2955,2970,15
+confirmation adaptive,25121,Always B,Commit through 8 collisions,2955,2970,15
+confirmation adaptive,67191,Always B,Commit through 8 collisions,2955,2970,15
+confirmation adaptive,25121,Always B,Conditional EV,3996,3996,0
+confirmation adaptive,67191,Always B,Conditional EV,3996,3996,0
+confirmation adaptive,25121,Always B,Cycle FL,3444,3466,22
+confirmation adaptive,67191,Always B,Cycle FL,3444,3466,22
+confirmation adaptive,25121,Always B,Delayed sharing recognizer,2955,2970,15
+confirmation adaptive,67191,Always B,Delayed sharing recognizer,2955,2970,15
+confirmation adaptive,25121,Always B,EV 24,3996,3996,0
+confirmation adaptive,67191,Always B,EV 24,3996,3996,0
+confirmation adaptive,25121,Always B,EV 8,3996,3996,0
+confirmation adaptive,67191,Always B,EV 8,3996,3996,0
+confirmation adaptive,25121,Always B,Lateral biased,3544,3544,0
+confirmation adaptive,67191,Always B,Lateral biased,3516,3516,0
+confirmation adaptive,25121,Always B,Repeat on success,4000,4000,0
+confirmation adaptive,67191,Always B,Repeat on success,4000,4000,0
+confirmation adaptive,25121,Commit through 8 collisions,Conditional EV,2955,2970,15
+confirmation adaptive,67191,Commit through 8 collisions,Conditional EV,2955,2970,15
+confirmation adaptive,25121,Commit through 8 collisions,Cycle FL,2970,2970,0
+confirmation adaptive,67191,Commit through 8 collisions,Cycle FL,2970,2970,0
+confirmation adaptive,25121,Commit through 8 collisions,Delayed sharing recognizer,2970,2970,0
+confirmation adaptive,67191,Commit through 8 collisions,Delayed sharing recognizer,2970,2970,0
+confirmation adaptive,25121,Commit through 8 collisions,EV 24,2955,2970,15
+confirmation adaptive,67191,Commit through 8 collisions,EV 24,2955,2970,15
+confirmation adaptive,25121,Commit through 8 collisions,EV 8,2955,2970,15
+confirmation adaptive,67191,Commit through 8 collisions,EV 8,2955,2970,15
+confirmation adaptive,25121,Commit through 8 collisions,Lateral biased,2955,2970,15
+confirmation adaptive,67191,Commit through 8 collisions,Lateral biased,2955,2970,15
+confirmation adaptive,25121,Commit through 8 collisions,Repeat on success,2955,2970,15
+confirmation adaptive,67191,Commit through 8 collisions,Repeat on success,2955,2970,15
+confirmation adaptive,25121,Conditional EV,Cycle FL,2959,2468,-491
+confirmation adaptive,67191,Conditional EV,Cycle FL,2959,2468,-491
+confirmation adaptive,25121,Conditional EV,Delayed sharing recognizer,2955,2970,15
+confirmation adaptive,67191,Conditional EV,Delayed sharing recognizer,2955,2970,15
+confirmation adaptive,25121,Conditional EV,EV 24,3996,3996,0
+confirmation adaptive,67191,Conditional EV,EV 24,3996,3996,0
+confirmation adaptive,25121,Conditional EV,EV 8,3996,3996,0
+confirmation adaptive,67191,Conditional EV,EV 8,3996,3996,0
+confirmation adaptive,25121,Conditional EV,Lateral biased,3564,3564,0
+confirmation adaptive,67191,Conditional EV,Lateral biased,3596,3596,0
+confirmation adaptive,25121,Conditional EV,Repeat on success,3996,3996,0
+confirmation adaptive,67191,Conditional EV,Repeat on success,3996,3996,0
+confirmation adaptive,25121,Cycle FL,Delayed sharing recognizer,2970,2970,0
+confirmation adaptive,67191,Cycle FL,Delayed sharing recognizer,2970,2970,0
+confirmation adaptive,25121,Cycle FL,EV 24,3459,3466,7
+confirmation adaptive,67191,Cycle FL,EV 24,3459,3466,7
+confirmation adaptive,25121,Cycle FL,EV 8,3459,3466,7
+confirmation adaptive,67191,Cycle FL,EV 8,3459,3466,7
+confirmation adaptive,25121,Cycle FL,Lateral biased,3203,3210,7
+confirmation adaptive,67191,Cycle FL,Lateral biased,3256,3263,7
+confirmation adaptive,25121,Cycle FL,Repeat on success,3459,3466,7
+confirmation adaptive,67191,Cycle FL,Repeat on success,3459,3466,7
+confirmation adaptive,25121,Delayed sharing recognizer,EV 24,2955,2970,15
+confirmation adaptive,67191,Delayed sharing recognizer,EV 24,2955,2970,15
+confirmation adaptive,25121,Delayed sharing recognizer,EV 8,2955,2970,15
+confirmation adaptive,67191,Delayed sharing recognizer,EV 8,2955,2970,15
+confirmation adaptive,25121,Delayed sharing recognizer,Lateral biased,2955,2970,15
+confirmation adaptive,67191,Delayed sharing recognizer,Lateral biased,2955,2970,15
+confirmation adaptive,25121,Delayed sharing recognizer,Repeat on success,2955,2970,15
+confirmation adaptive,67191,Delayed sharing recognizer,Repeat on success,2955,2970,15
+confirmation adaptive,25121,EV 24,EV 8,3996,3996,0
+confirmation adaptive,67191,EV 24,EV 8,3996,3996,0
+confirmation adaptive,25121,EV 24,Lateral biased,3520,3520,0
+confirmation adaptive,67191,EV 24,Lateral biased,3632,3632,0
+confirmation adaptive,25121,EV 24,Repeat on success,3996,3996,0
+confirmation adaptive,67191,EV 24,Repeat on success,3996,3996,0
+confirmation adaptive,25121,EV 8,Lateral biased,3504,3504,0
+confirmation adaptive,67191,EV 8,Lateral biased,3532,3532,0
+confirmation adaptive,25121,EV 8,Repeat on success,3996,3996,0
+confirmation adaptive,67191,EV 8,Repeat on success,3996,3996,0
+confirmation adaptive,25121,Lateral biased,Repeat on success,3612,3612,0
+confirmation adaptive,67191,Lateral biased,Repeat on success,3568,3568,0

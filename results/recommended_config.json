@@ -1,0 +1,27 @@
+{
+  "strategy": "V6 tuned",
+  "settings": {
+    "version": 6,
+    "fixed_side": "L",
+    "commitment": 10,
+    "window": 60,
+    "resistance": 0.43,
+    "joint_resistance": 0.42,
+    "collision_streak": 7,
+    "negotiation": 15,
+    "sharing_sides": 2,
+    "forward_success": 0.75,
+    "share_enter_margin": 0.02,
+    "share_exit_margin": 0.15,
+    "cooldown": 60,
+    "clear_streak": 3,
+    "reinvasion": 12,
+    "scheduled": 500,
+    "period_confidence": 0.82,
+    "model_gain": 0.025,
+    "model_min_count": 5,
+    "model_window": 64,
+    "model_validation": 12,
+    "model_epoch": 24
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "summary": {
+    "calls": 8000,
+    "avg_ms": 0.8700394219936243,
+    "max_ms": 10.14572100029909,
+    "invalid": 0,
+    "timeouts": 0,
+    "parity_mismatches": 0
+  },
+  "fixtures": [
+    {
+      "fixture": "unopposed",
+      "seat": 0,
+      "rounds": 1000,
+      "points": 4000,
+      "avg_ms": 0.9791956299741287,
+      "max_ms": 10.14572100029909,
+      "invalid": 0,
+      "timeouts": 0,
+      "parity_mismatches": 0
+    },
+    {
+      "fixture": "contested",
+      "seat": 1,
+      "rounds": 1000,
+      "points": 2685,
+      "avg_ms": 0.6351576920278603,
+      "max_ms": 2.151951999621815,
+      "invalid": 0,
+      "timeouts": 0,
+      "parity_mismatches": 0
+    },
+    {
+      "fixture": "two stubborn opponents",
+      "seat": 2,
+      "rounds": 1000,
+      "points": 2820,
+      "avg_ms": 0.6646478650091012,
+      "max_ms": 3.598281000449788,
+      "invalid": 0,
+      "timeouts": 0,
+      "parity_mismatches": 0
+    },
+    {
+      "fixture": "negotiation",
+      "seat": 0,
+      "rounds": 1000,
+      "points": 2996,
+      "avg_ms": 1.3181373870011157,
+      "max_ms": 6.617330000153743,
+      "invalid": 0,
+      "timeouts": 0,
+      "parity_mismatches": 0
+    },
+    {
+      "fixture": "long-period forecast",
+      "seat": 1,
+      "rounds": 1000,
+      "points": 3156,
+      "avg_ms": 0.9841412649839185,
+      "max_ms": 3.0935509985283716,
+      "invalid": 0,
+      "timeouts": 0,
+      "parity_mismatches": 0
+    },
+    {
+      "fixture": "midgame shift",
+      "seat": 2,
+      "rounds": 1000,
+      "points": 3182,
+      "avg_ms": 0.647991285961325,
+      "max_ms": 4.059827000673977,
+      "invalid": 0,
+      "timeouts": 0,
+      "parity_mismatches": 0
+    },
+    {
+      "fixture": "reactive opponents",
+      "seat": 0,
+      "rounds": 1000,
+      "points": 3820,
+      "avg_ms": 0.9972621289925883,
+      "max_ms": 3.946717000872013,
+      "invalid": 0,
+      "timeouts": 0,
+      "parity_mismatches": 0
+    },
+    {
+      "fixture": "random opponents",
+      "seat": 1,
+      "rounds": 1000,
+      "points": 2371,
+      "avg_ms": 0.7337821219989564,
+      "max_ms": 2.29180600035761,
+      "invalid": 0,
+      "timeouts": 0,
+      "parity_mismatches": 0
+    }
+  ]
+}
