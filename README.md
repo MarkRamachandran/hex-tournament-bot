@@ -1,38 +1,131 @@
-# Hex tournament bot
+# Hex Tournament Bot
 
-A Python 3.10+ entry for a repeated three-player Hex tournament. In each simultaneous round, a bot can move forward (`F`, 4 points), left or right (`L` or `R`, 3 points), or backward (`B`, 2 points). Forward and lateral collisions score zero. Backward is always safe. Tournament rank is based on cumulative personal points.
+A Python-based competitive strategy bot for a repeated three-player game, combining game theory, probabilistic opponent modeling, expected value maximization, and robust parameter optimization.
 
-The selected V9 starts with a 100-round forward commitment and uses a 60-round cutoff when both opponents persistently block. It can extend the opening when blocking declines across two consecutive observation windows. It tests forward sharing for 15 rounds and checks for a chance to reclaim an open center. The entry reconstructs its state from completed histories each time `move(mine, left, right)` is called.
+## Game Overview
 
-## Run locally
+In each simultaneous round, three competing bots choose one of four moves:
 
-```sh
-python3 backtester.py --list-opponents
-python3 backtester.py --seed 42 "Always F" "Cycle FFL" "EV 24"
-python3 -m unittest discover -s tests -v
-```
+| Move | Points | Risk |
+|---|---:|---|
+| Forward (F) | 4 | Collision |
+| Left (L) | 3 | Collision |
+| Right (R) | 3 | Collision |
+| Backward (B) | 2 | None |
 
-Copy the root `hex_bot.py` into the official runner's `bots/` directory when entering the tournament. Keep the rest of this repository outside that directory.
+Collisions yield zero points. Backward is always safe. Tournament rankings are determined by cumulative personal points.
+
+The objective is to maximize long-term payoffs against opponents with unknown and potentially adaptive strategies.
+
+## Strategy
+
+The final implementation (V9) combines several strategic approaches:
+
+- **Strategic commitment:** Initially contest forward, sacrificing short-term expected value to encourage opponents to concede the highest-paying position.
+- **Cooperative signaling:** Attempt to establish profitable sharing arrangements with persistent blockers through recognizable movement patterns.
+- **Expected value maximization:** Estimate collision probabilities using recent opponent behavior, accounting for joint probabilities rather than assuming independence.
+- **Predictive modeling:** Detect periodic and conditional opponent behavior, adopting predictive models when they outperform historical frequency estimates on separate validation data.
+- **Dynamic adaptation:** Exploit temporary openings, reclaim abandoned positions, and use cooldowns and asymmetric thresholds to prevent excessive strategy switching.
+- **Robust optimization:** Calibrate parameters through backtesting and minimax regret analysis across diverse opponent populations.
+
+The strategy balances immediate expected payoff against the potential long-term benefits of influencing opponent behavior.
+
+See [strategy.md](strategy.md) for detailed strategy and development notes.
+
+## Backtesting and Optimization
+
+A custom backtesting framework evaluates the bot against fixed, random, periodic, reactive, and predictive opponents.
+
+51 strategy configurations were evaluated across eight tournament populations using two seeds. Parameters were selected using minimax regret rather than exclusively maximizing average performance, reducing dependence on the composition of the tournament field.
+
+The selected configuration was subsequently evaluated in fresh confirmation runs.
 
 ## Results
 
-In the two-seed sweep across eight populations, V9 averaged **3,178.6 points per 1,000-round subgame**, with **2,918.7** in its lowest-scoring population. It had the lowest worst-population regret (**129.2 points**) among 51 tested configurations. In fresh confirmation runs it averaged **3,157.6** and placed **1st–3rd**.
+| Metric | V9 Performance |
+|---|---:|
+| Average benchmark score per 1,000 rounds | 3,178.6 |
+| Lowest-scoring benchmark population | 2,918.7 |
+| Worst-population regret | 129.2 |
+| Fresh confirmation average | 3,157.6 |
+| Simulated tournament placements | 1st–3rd |
+| Maximum observed execution time | 10.15 ms |
+| Tournament execution limit | 100 ms |
+| Validated function calls | 8,000 |
+| Timeouts | 0 |
+| Mismatches with simulator | 0 |
 
-The recorded live check timed 8,000 calls under the official 100 ms alarm, with a maximum of **10.15 ms**, zero timeouts, and zero mismatches with the simulator. To reproduce a live timing check, run `python3 validate_live.py --out results/local_live.json` on a platform with `SIGALRM` and `setitimer`.
+V9 achieved the lowest worst-population regret among the 51 tested configurations.
 
-- [V9 report](results/v9_report.md) and [per-seed tournament results](results/v9_tournaments.csv)
-- [Fresh confirmation](results/v9_confirmation.csv) and [claimant comparisons](results/v9_claimants.csv)
-- [Earlier strategy results](results/analysis.md) and [development notes](strategy.md)
+These results reflect simulated tournament performance. Actual performance depends on the strategies employed by competing bots.
 
-## Repository layout
+### Detailed Results
+
+- [V9 benchmark report](results/v9_report.md)
+- [Per-seed tournament results](results/v9_tournaments.csv)
+- [Fresh confirmation results](results/v9_confirmation.csv)
+- [Claimant comparisons](results/v9_claimants.csv)
+- [Earlier strategy experiments](results/analysis.md)
+
+## Technical Implementation
+
+The standalone tournament bot uses only the Python standard library and reconstructs its internal state from completed move histories each time `move(mine, left, right)` is called, satisfying the tournament's stateless execution requirement.
+
+The testing framework covers scoring rules, simultaneous move histories, stateless replay, strategic phase transitions, and opponent prediction.
+
+## Repository Layout
 
 | Path | Purpose |
 |---|---|
 | `hex_bot.py` | Standalone tournament submission |
-| `backtester.py` | Scoring, matchup simulation, and round-robin ranking |
-| `opponents/` | Shared baseline policies, including fixed, random, periodic, reactive, and predictive opponents |
-| `benchmark_v9.py` and `followup.py` | Adversarial lineups and their additional opponent policies |
-| `tests/` | Score rules, simultaneous histories, stateless replay, phase logic, and prediction |
-| `results/` | Recorded scores, rank tables, timing, plots, and experiment data |
+| `backtester.py` | Matchup simulation and tournament scoring |
+| `opponents/` | Baseline and adaptive opponent policies |
+| `optimize.py` | Strategy parameter optimization |
+| `benchmark_v9.py` | V9 benchmark experiments |
+| `tests/` | Automated correctness tests |
+| `results/` | Benchmark data, reports, and plots |
+| `strategy.md` | Detailed strategic reasoning |
 
-The V9 sweep and confirmation can be rerun with `python3 benchmark_v9.py`, `python3 confirm_v9.py`, and `python3 report_v9.py`. They take several minutes. The older chart generator uses Matplotlib.
+## Running Locally
+
+Requires Python 3.10 or later.
+
+List available opponents:
+
+```sh
+python3 backtester.py --list-opponents
+```
+
+Run an example tournament:
+
+```sh
+python3 backtester.py --seed 42 "Always F" "Cycle FFL" "EV 24"
+```
+
+Run automated tests:
+
+```sh
+python3 -m unittest discover -s tests -v
+```
+
+### Reproducing Benchmarks
+
+```sh
+python3 benchmark_v9.py
+python3 confirm_v9.py
+python3 report_v9.py
+```
+
+These experiments take several minutes.
+
+### Execution-Time Validation
+
+```sh
+python3 validate_live.py --out results/local_live.json
+```
+
+Timing validation requires a platform supporting `SIGALRM` and `setitimer`. The older chart generator requires Matplotlib.
+
+### Tournament Submission
+
+Copy only `hex_bot.py` into the official runner's `bots/` directory. Keep the rest of the repository outside that directory.
