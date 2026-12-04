@@ -1,0 +1,11 @@
+{
+  "strategy": "V9 100/60 +24",
+  "average": 3178.589898989899,
+  "worst": 2918.688888888889,
+  "worst_population": "aggressive field",
+  "worst_regret": 129.16666666666652,
+  "mean_regret": 63.61818181818171,
+  "mean_rank": 2.5,
+  "worst_rank": 4,
+  "settings": "{\"version\": 9, \"fixed_side\": \"L\", \"commitment\": 100, \"window\": 60, \"resistance\": 0.43, \"joint_resistance\": 0.42, \"collision_streak\": 7, \"negotiation\": 15, \"sharing_sides\": 2, \"forward_success\": 0.75, \"share_enter_margin\": 0.02, \"share_exit_margin\": 0.15, \"cooldown\": 60, \"clear_streak\": 3, \"reinvasion\": 12, \"scheduled\": 500, \"period_confidence\": 0.82, \"model_gain\": 0.025, \"model_min_count\": 5, \"model_window\": 64, \"model_validation\": 12, \"model_epoch\": 24, \"two_commitment\": 60, \"extension\": 24, \"max_extensions\": 2, \"release_clear\": 8}"
+}

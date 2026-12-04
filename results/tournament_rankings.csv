@@ -1,0 +1,107 @@
+strategy,population,seed,entrants,subgames,all_trios,rank,total,leader,leader_total,average
+V0 Always F,adaptive field,6901,11,45,165,11,92132,Period-aware EV,142831,2047.3777777777777
+V0 Always F,adaptive field,9743,11,45,165,11,92004,Period-aware EV,141819,2044.5333333333333
+V0 Always F,aggressive field,6901,11,45,165,9,55484,Commit through 22 collisions,132737,1232.9777777777779
+V0 Always F,aggressive field,9743,11,45,165,9,55452,Commit through 22 collisions,132557,1232.2666666666667
+V0 Always F,predictable field,6901,11,45,165,6,118152,Conditional EV,142302,2625.6
+V0 Always F,predictable field,9743,11,45,165,6,118080,Conditional EV,143263,2624.0
+V1 Always L,adaptive field,6901,11,45,165,10,101379,Period-aware EV,145462,2252.866666666667
+V1 Always L,adaptive field,9743,11,45,165,10,101457,Commit 25,144403,2254.6
+V1 Always L,aggressive field,6901,11,45,165,1,135000,00 Entry,135000,3000.0
+V1 Always L,aggressive field,9743,11,45,165,1,135000,00 Entry,135000,3000.0
+V1 Always L,predictable field,6901,11,45,165,6,113916,Conditional EV,146666,2531.4666666666667
+V1 Always L,predictable field,9743,11,45,165,6,113841,Conditional EV,147584,2529.8
+V1 Always R,adaptive field,6901,11,45,165,8,122421,Period-aware EV,147504,2720.4666666666667
+V1 Always R,adaptive field,9743,11,45,165,8,122238,Period-aware EV,146446,2716.4
+V1 Always R,aggressive field,6901,11,45,165,4,123204,Commit through 22 collisions,134665,2737.866666666667
+V1 Always R,aggressive field,9743,11,45,165,4,123345,Predictive copy,134606,2741.0
+V1 Always R,predictable field,6901,11,45,165,5,125664,Conditional EV,146839,2792.5333333333333
+V1 Always R,predictable field,9743,11,45,165,4,125589,Conditional EV,147830,2790.866666666667
+V2 Adaptive lateral,adaptive field,6901,11,45,165,6,130580,Period-aware EV,145494,2901.777777777778
+V2 Adaptive lateral,adaptive field,9743,11,45,165,6,130614,Period-aware EV,144447,2902.5333333333333
+V2 Adaptive lateral,aggressive field,6901,11,45,165,1,135000,00 Entry,135000,3000.0
+V2 Adaptive lateral,aggressive field,9743,11,45,165,1,135000,00 Entry,135000,3000.0
+V2 Adaptive lateral,predictable field,6901,11,45,165,4,132986,Conditional EV,146666,2955.2444444444445
+V2 Adaptive lateral,predictable field,9743,11,45,165,4,132968,Conditional EV,147584,2954.8444444444444
+V3 Full-history EV,adaptive field,6901,11,45,165,5,134324,Period-aware EV,145210,2984.9777777777776
+V3 Full-history EV,adaptive field,9743,11,45,165,6,133998,Period-aware EV,145154,2977.733333333333
+V3 Full-history EV,aggressive field,6901,11,45,165,2,134865,Predictive copy,134876,2997.0
+V3 Full-history EV,aggressive field,9743,11,45,165,2,134865,Predictive copy,134890,2997.0
+V3 Full-history EV,predictable field,6901,11,45,165,4,133985,Conditional EV,146062,2977.4444444444443
+V3 Full-history EV,predictable field,9743,11,45,165,4,133347,Conditional EV,146817,2963.266666666667
+V4 Claim + EV,adaptive field,6901,11,45,165,2,140105,Period-aware EV,142831,3113.4444444444443
+V4 Claim + EV,adaptive field,9743,11,45,165,2,140048,Period-aware EV,141819,3112.177777777778
+V4 Claim + EV,aggressive field,6901,11,45,165,3,128934,Commit through 22 collisions,132737,2865.2
+V4 Claim + EV,aggressive field,9743,11,45,165,3,128957,Commit through 22 collisions,132557,2865.711111111111
+V4 Claim + EV,predictable field,6901,11,45,165,4,134407,Conditional EV,142108,2986.822222222222
+V4 Claim + EV,predictable field,9743,11,45,165,4,134329,Conditional EV,143205,2985.088888888889
+V5 + Sharing,adaptive field,6901,11,45,165,2,141538,Period-aware EV,142831,3145.288888888889
+V5 + Sharing,adaptive field,9743,11,45,165,2,141518,Period-aware EV,141819,3144.8444444444444
+V5 + Sharing,aggressive field,6901,11,45,165,4,126340,Predictive copy,132985,2807.5555555555557
+V5 + Sharing,aggressive field,9743,11,45,165,4,126351,Predictive copy,132963,2807.8
+V5 + Sharing,predictable field,6901,11,45,165,4,134146,Conditional EV,142103,2981.0222222222224
+V5 + Sharing,predictable field,9743,11,45,165,4,134097,Conditional EV,143213,2979.9333333333334
+V6 + Periodicity,adaptive field,6901,11,45,165,1,144614,00 Entry,144614,3213.6444444444446
+V6 + Periodicity,adaptive field,9743,11,45,165,1,144452,00 Entry,144452,3210.0444444444443
+V6 + Periodicity,aggressive field,6901,11,45,165,4,127949,Commit through 22 collisions,132737,2843.311111111111
+V6 + Periodicity,aggressive field,9743,11,45,165,4,127957,Predictive copy,132603,2843.488888888889
+V6 + Periodicity,predictable field,6901,11,45,165,2,136518,Conditional EV,142090,3033.733333333333
+V6 + Periodicity,predictable field,9743,11,45,165,2,136441,Conditional EV,143011,3032.0222222222224
+V7 + Reacquisition,adaptive field,6901,11,45,165,1,144271,00 Entry,144271,3206.0222222222224
+V7 + Reacquisition,adaptive field,9743,11,45,165,1,144075,00 Entry,144075,3201.6666666666665
+V7 + Reacquisition,aggressive field,6901,11,45,165,4,126299,Commit through 22 collisions,132737,2806.6444444444446
+V7 + Reacquisition,aggressive field,9743,11,45,165,4,126307,Predictive copy,132678,2806.822222222222
+V7 + Reacquisition,predictable field,6901,11,45,165,3,135026,Conditional EV,142172,3000.5777777777776
+V7 + Reacquisition,predictable field,9743,11,45,165,3,134515,Conditional EV,143221,2989.222222222222
+V8 + Conditional models,adaptive field,6901,11,45,165,1,144385,00 Entry,144385,3208.5555555555557
+V8 + Conditional models,adaptive field,9743,11,45,165,1,144249,00 Entry,144249,3205.5333333333333
+V8 + Conditional models,aggressive field,6901,11,45,165,4,126385,Commit through 22 collisions,132737,2808.5555555555557
+V8 + Conditional models,aggressive field,9743,11,45,165,4,126387,Predictive copy,132580,2808.6
+V8 + Conditional models,predictable field,6901,11,45,165,3,135091,Conditional EV,142180,3002.0222222222224
+V8 + Conditional models,predictable field,9743,11,45,165,3,134604,Conditional EV,143203,2991.2
+V4 tuned,adaptive field,6901,11,45,165,3,139980,Commit 25,144335,3110.6666666666665
+V4 tuned,adaptive field,9743,11,45,165,3,139996,Commit 25,144132,3111.0222222222224
+V4 tuned,aggressive field,6901,11,45,165,1,133962,00 Entry,133962,2976.9333333333334
+V4 tuned,aggressive field,9743,11,45,165,1,133950,00 Entry,133950,2976.6666666666665
+V4 tuned,predictable field,6901,11,45,165,3,137889,Conditional EV,142100,3064.2
+V4 tuned,predictable field,9743,11,45,165,3,137478,Conditional EV,143214,3055.0666666666666
+V5 tuned,adaptive field,6901,11,45,165,3,141611,Commit 25,144193,3146.911111111111
+V5 tuned,adaptive field,9743,11,45,165,3,141609,Commit 25,143992,3146.866666666667
+V5 tuned,aggressive field,6901,11,45,165,3,133704,Commit through 22 collisions,134497,2971.2
+V5 tuned,aggressive field,9743,11,45,165,3,133695,Commit through 22 collisions,134309,2971.0
+V5 tuned,predictable field,6901,11,45,165,2,137980,Conditional EV,142155,3066.222222222222
+V5 tuned,predictable field,9743,11,45,165,2,137540,Conditional EV,143216,3056.4444444444443
+V6 tuned,adaptive field,6901,11,45,165,1,146509,00 Entry,146509,3255.7555555555555
+V6 tuned,adaptive field,9743,11,45,165,1,146314,00 Entry,146314,3251.4222222222224
+V6 tuned,aggressive field,6901,11,45,165,1,135701,00 Entry,135701,3015.5777777777776
+V6 tuned,aggressive field,9743,11,45,165,1,135704,00 Entry,135704,3015.6444444444446
+V6 tuned,predictable field,6901,11,45,165,2,140464,Conditional EV,142120,3121.4222222222224
+V6 tuned,predictable field,9743,11,45,165,2,140049,Conditional EV,142960,3112.2
+V7 tuned,adaptive field,6901,11,45,165,1,146179,00 Entry,146179,3248.4222222222224
+V7 tuned,adaptive field,9743,11,45,165,1,146018,00 Entry,146018,3244.8444444444444
+V7 tuned,aggressive field,6901,11,45,165,1,136651,00 Entry,136651,3036.688888888889
+V7 tuned,aggressive field,9743,11,45,165,1,136701,00 Entry,136701,3037.8
+V7 tuned,predictable field,6901,11,45,165,3,137645,Conditional EV,142238,3058.777777777778
+V7 tuned,predictable field,9743,11,45,165,3,137181,Conditional EV,143188,3048.4666666666667
+V8 tuned,adaptive field,6901,11,45,165,1,146331,00 Entry,146331,3251.8
+V8 tuned,adaptive field,9743,11,45,165,1,146222,00 Entry,146222,3249.3777777777777
+V8 tuned,aggressive field,6901,11,45,165,1,136651,00 Entry,136651,3036.688888888889
+V8 tuned,aggressive field,9743,11,45,165,1,136705,00 Entry,136705,3037.8888888888887
+V8 tuned,predictable field,6901,11,45,165,3,137677,Conditional EV,142261,3059.488888888889
+V8 tuned,predictable field,9743,11,45,165,3,137259,Conditional EV,143209,3050.2
+V6 tuned,confirmation mixed,25121,11,45,165,1,140708,00 Entry,140708,3126.8444444444444
+V6 tuned,confirmation mixed,67191,11,45,165,1,140557,00 Entry,140557,3123.488888888889
+V6 tuned,confirmation adaptive,25121,11,45,165,3,149108,Delayed sharing recognizer,164499,3313.511111111111
+V6 tuned,confirmation adaptive,67191,11,45,165,3,149261,Delayed sharing recognizer,164797,3316.911111111111
+V8 tuned,confirmation mixed,25121,11,45,165,1,139881,00 Entry,139881,3108.4666666666667
+V8 tuned,confirmation mixed,67191,11,45,165,1,139777,00 Entry,139777,3106.1555555555556
+V8 tuned,confirmation adaptive,25121,11,45,165,3,148650,Delayed sharing recognizer,164538,3303.3333333333335
+V8 tuned,confirmation adaptive,67191,11,45,165,3,148797,Delayed sharing recognizer,164837,3306.6
+V3 Full-history EV,confirmation mixed,25121,11,45,165,5,135081,Period-aware EV,141146,3001.8
+V3 Full-history EV,confirmation mixed,67191,11,45,165,5,135050,Period-aware EV,141170,3001.1111111111113
+V3 Full-history EV,confirmation adaptive,25121,11,45,165,7,136902,Delayed sharing recognizer,164843,3042.266666666667
+V3 Full-history EV,confirmation adaptive,67191,11,45,165,7,136822,Delayed sharing recognizer,165149,3040.488888888889
+V8 + Conditional models,confirmation mixed,25121,11,45,165,5,134808,Period-aware EV,138085,2995.733333333333
+V8 + Conditional models,confirmation mixed,67191,11,45,165,5,134717,Period-aware EV,138051,2993.711111111111
+V8 + Conditional models,confirmation adaptive,25121,11,45,165,1,158377,00 Entry,158377,3519.488888888889
+V8 + Conditional models,confirmation adaptive,67191,11,45,165,2,158372,Delayed sharing recognizer,158723,3519.3777777777777
